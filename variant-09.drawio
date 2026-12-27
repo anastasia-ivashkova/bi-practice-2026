@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="pjx2gQ7NSD_YtFGHy_qK">
+    <mxGraphModel dx="910" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RG4uBEFmsU0RZ-hhHp6w-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="Бизнес" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="RG4uBEFmsU0RZ-hhHp6w-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="75" width="75" x="339" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="RG4uBEFmsU0RZ-hhHp6w-3" edge="1" parent="1" source="RG4uBEFmsU0RZ-hhHp6w-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.295;entryY=0.973;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="RG4uBEFmsU0RZ-hhHp6w-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
